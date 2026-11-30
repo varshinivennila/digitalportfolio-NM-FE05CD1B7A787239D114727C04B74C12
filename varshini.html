@@ -1,55 +1,297 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Varshini M's Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M. Varshini | Portfolio</title>
+
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
+            background: #f5f8ff;
+            color: #26344a;
+            line-height: 1.7;
         }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
+
+        header {
+            background: #123b70;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background: white;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        nav a {
+            color: #123b70;
+            text-decoration: none;
+            margin: 0 13px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #2878c8;
+        }
+
+        section {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #e1e8f2;
+        }
+
+        h2 {
+            color: #123b70;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #dce8f8;
+            padding-bottom: 10px;
+        }
+
+        .project, .certificate, .education {
+            background: #f5f8ff;
             padding: 20px;
-            background-color: #fff;
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin: 16px 0;
+            border-left: 4px solid #2878c8;
+            border-radius: 7px;
         }
-        h1, h2, h3 {
-            color: #333;
+
+        .project h3,
+        .education h3,
+        .certificate h3 {
+            color: #123b70;
+            margin-bottom: 8px;
         }
-        ul {
-            list-style-type: disc;
-            padding-left: 20px;
+
+        .skills span {
+            display: inline-block;
+            background: #e5efff;
+            color: #123b70;
+            padding: 9px 18px;
+            margin: 7px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        #contact a {
+            color: #1769aa;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #123b70;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            section {
+                margin: 18px 12px;
+                padding: 22px;
+            }
         }
     </style>
 </head>
+
 <body>
-    <div class="container">
-        <h1>My Portfolio</h1>
-        <h2>Name: Varshini M</h2>
 
-        <h3>Education Details</h3>
-        <p>III-BSC Computer Science, SNMV College of Arts and Science</p>
+    <!-- Header -->
+    <header>
+        <h1>M. VARSHINI</h1>
+        <p>M.Sc Artificial Intelligence (Pursuing)</p>
+        <p>Student | Artificial Intelligence Enthusiast</p>
+    </header>
 
-        <h3>Soft Skills</h3>
-        <ul>
-            <li>Good Listener</li>
-            <li>Decision Maker</li>
-        </ul>
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-        <h3>Hard Skills</h3>
-        <ul>
-            <li>C</li>
-            <li>Java</li>
-            <li>Linux</li>
-            <li>VB</li>
-        </ul>
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
 
-        <h3>Contact</h3>
-        <p>Phone: 6380743742</p>
-        <p>Email: varshinimarappan15@gmail.com</p>
-        <p>Location: Coimbatore</p>
-    </div>
+        <p>
+            I am M. Varshini, currently pursuing M.Sc Artificial
+            Intelligence at Bharathiar University, Coimbatore.
+            I have completed my B.Sc Computer Science at
+            SNMV College of Arts and Science, Coimbatore.
+        </p>
+
+        <p>
+            I am interested in Artificial Intelligence,
+            Machine Learning, and technology-based applications.
+            I am eager to improve my technical knowledge
+            and develop practical solutions through projects.
+        </p>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="education">
+            <h3>M.Sc Artificial Intelligence</h3>
+            <p><b>Status:</b> Pursuing</p>
+            <p>Bharathiar University, Coimbatore</p>
+        </div>
+
+        <div class="education">
+            <h3>B.Sc Computer Science</h3>
+            <p>SNMV College of Arts and Science,</p>
+            <p>Malumachampatti, Coimbatore</p>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Academic Projects</h2>
+
+        <div class="project">
+            <h3>UG Project</h3>
+
+            <h4>
+                Web-Based Healthcare Enquiry and Doctor
+                Appointment Management System
+            </h4>
+
+            <p>
+                A web-based healthcare application designed
+                to support patient enquiries and doctor
+                appointment management.
+            </p>
+
+            <p><b>Technologies:</b> PHP, MySQL</p>
+        </div>
+
+        <div class="project">
+            <h3>PG Mini Project 1</h3>
+
+            <h4>Credit Card Detection Using ML and DL</h4>
+
+            <p>
+                An academic project focused on applying
+                Machine Learning and Deep Learning techniques
+                for credit card detection.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>PG Mini Project 2</h3>
+
+            <h4>
+                Cervical Cancer Prediction Using Machine
+                Learning and a Hybrid Classification Approach
+            </h4>
+
+            <p>
+                An academic project focused on applying
+                Machine Learning and hybrid classification
+                techniques for cervical cancer prediction.
+            </p>
+        </div>
+
+        <!-- PG Final Project can be added here later -->
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <span>Python</span>
+            <span>Excel</span>
+            <span>HTML</span>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates">
+        <h2>Certifications</h2>
+
+        <div class="certificate">
+            <h3>SWAYAM</h3>
+            <p>Object-Oriented Programming (OOPS) - Completed</p>
+        </div>
+
+        <div class="certificate">
+            <h3>Typewriting</h3>
+            <p>Typewriting Certificate</p>
+        </div>
+
+        <div class="certificate">
+            <h3>Online Certifications</h3>
+            <p>Excel Certification</p>
+            <p>PHP Certification</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            <b>Email:</b>
+            <a href="mailto:varshinimarappan15@gmail.com">
+                varshinimarappan15@gmail.com
+            </a>
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 M. Varshini | Personal Portfolio</p>
+    </footer>
+
 </body>
 </html>
